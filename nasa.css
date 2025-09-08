@@ -1,0 +1,125 @@
+ * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #0b0d17;
+      color: white;
+      line-height: 1.6;
+    }
+
+    
+    header {
+      background: black;
+      padding: 1rem 2rem;
+    }
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .navbar img {
+      width: 70px;
+    }
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+    .nav-links a:hover {
+      color: #ff3c00;
+    }
+
+    
+    .hero {
+      text-align: center;
+      padding: 5rem 2rem;
+      background: url('https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo.png') no-repeat center/contain,
+                  url('https://science.nasa.gov/wp-content/uploads/2023/06/hubble-space-wallpaper.jpg') no-repeat center/cover;
+      background-blend-mode: overlay;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+    .hero p {
+      margin-bottom: 1rem;
+    }
+    .hero .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      background: #ff3c00;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+
+    
+    .missions {
+      padding: 3rem 2rem;
+      text-align: center;
+    }
+    .missions h2 {
+      font-size: 2rem;
+      margin-bottom: 1.5rem;
+    }
+    .mission-cards {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .card {
+      background: #1c1f2a;
+      padding: 20px;
+      border-radius: 10px;
+      width: 250px;
+    }
+
+    
+    .gallery {
+      padding: 3rem 2rem;
+      background: #111;
+      text-align: center;
+    }
+    .gallery h2 {
+      margin-bottom: 1rem;
+    }
+    .gallery-grid {
+      display: flex;
+      gap: 15px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .gallery-grid img {
+      width: 250px;
+      border-radius: 10px;
+      transition: transform 0.3s;
+    }
+    .gallery-grid img:hover {
+      transform: scale(1.05);
+    }
+
+    
+    footer {
+      background: black;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+    footer a {
+      color: #ff3c00;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+  
+
+
+  
